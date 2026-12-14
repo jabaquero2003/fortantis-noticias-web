@@ -1318,6 +1318,71 @@
       "firstSeenEdition": 88,
       "lastSeenEdition": 88,
       "lastUpdated": "2026-11-27T14:34:50.417Z"
+    },
+    {
+      "caseId": "vedanta-resources-v-india",
+      "name": "Vedanta Resources v. India",
+      "claimant": "Vedanta Resources",
+      "respondent": "India",
+      "country": "India",
+      "forum": "Delhi High Court",
+      "sector": "Petróleo y gas",
+      "currentStage": "Anulación",
+      "developments": [
+        {
+          "storyId": "97f4a63c5f227777",
+          "editionId": 96,
+          "date": "2026-12-14",
+          "stage": "Anulación",
+          "summary": "La Corte High de Delhi anuló parcialmente un laudo que favorecía a Vedanta Resources en una disputa sobre un bloque petrolero en Rajastán, encontrando que el tribunal había reescrito efectivamente el contrato subyacente."
+        }
+      ],
+      "firstSeenEdition": 96,
+      "lastSeenEdition": 96,
+      "lastUpdated": "2026-12-14T14:34:37.127Z"
+    },
+    {
+      "caseId": "four-austrian-investors-v-t-rkiye",
+      "name": "Four Austrian investors v. Türkiye",
+      "claimant": "Four Austrian investors",
+      "respondent": "Türkiye",
+      "country": "Turkey",
+      "forum": "ICSID",
+      "sector": "Minería",
+      "currentStage": "Registro",
+      "developments": [
+        {
+          "storyId": "e02472bd760a8bbb",
+          "editionId": 96,
+          "date": "2026-12-14",
+          "stage": "Registro",
+          "summary": "Cuatro inversionistas austriacos presentaron un reclamo ante ICSID contra Türkiye sobre una empresa minera."
+        }
+      ],
+      "firstSeenEdition": 96,
+      "lastSeenEdition": 96,
+      "lastUpdated": "2026-12-14T14:34:37.127Z"
+    },
+    {
+      "caseId": "gina-rinehart-s-mining-company-v-two-children-of-gina-rinehart",
+      "name": "Gina Rinehart's mining company v. Two children of Gina Rinehart",
+      "claimant": "Gina Rinehart's mining company",
+      "respondent": "Two children of Gina Rinehart",
+      "country": "Australia",
+      "sector": "Minería",
+      "currentStage": "Laudo",
+      "developments": [
+        {
+          "storyId": "cbfdbf02450478ec",
+          "editionId": 96,
+          "date": "2026-12-14",
+          "stage": "Laudo",
+          "summary": "Dos hijos de la magnate minera australiana Gina Rinehart retiraron apelaciones sobre la propiedad de activos de mineral de hierro por billones de dólares tras un laudo en un arbitraje prolongado con su empresa minera."
+        }
+      ],
+      "firstSeenEdition": 96,
+      "lastSeenEdition": 96,
+      "lastUpdated": "2026-12-14T14:34:37.127Z"
     }
   ]
 }
